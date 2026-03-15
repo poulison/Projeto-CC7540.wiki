@@ -1,4 +1,4 @@
-### Histórias de usuários:
+## Histórias de usuários:
 - US01: Como usuário, quero criar uma conta com e-mail e senha, para acessar o
 sistema financeiro.
 - US02: Como usuário, quero fazer login na plataforma, para acessar meus dados
