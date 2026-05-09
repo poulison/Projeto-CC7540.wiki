@@ -59,4 +59,5 @@ antes da estimativa e garantir que todo o time tenha uma visão comum do problem
 reduzindo assim discrepâncias nas próximas rodadas de planning poker. Além de termos
 entendido o perfil de cada participante e reconhecer seu ponto de vista
 
-Documento em pdf: [Template_Relatorio_Parcial_Sprint2.docx (1) (2).pdf](https://github.com/user-attachments/files/27544906/Template_Relatorio_Parcial_Sprint2.docx.1.2.pdf)
+Documento em pdf: [Estimativa Planning Poker (att).pdf](https://github.com/user-attachments/files/27544922/Estimativa.Planning.Poker.att.pdf)
+
